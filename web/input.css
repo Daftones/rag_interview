@@ -1,0 +1,12 @@
+@import "tailwindcss" source(none);
+
+@source "./index.html";
+@source "./app.js";
+
+@theme {
+  --color-emerald-800: #115e3b;
+  --color-emerald-900: #064e3b;
+  --color-emerald-950: #022c22;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}

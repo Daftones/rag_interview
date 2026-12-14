@@ -1,0 +1,120 @@
+{"query_id": "python_intro_q1", "query": "Apa perbedaan int dan float?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_intro"]}
+{"query_id": "python_intro_q2", "query": "Bagaimana menggabungkan teks dengan operator Python?", "topic": "python", "split": "validation", "relevant_doc_ids": ["python_intro"]}
+{"query_id": "python_intro_q3", "query": "Bagaimana operasi pembagian bulat berbeda dari pembagian biasa?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_intro"]}
+{"query_id": "python_flow_q1", "query": "Bagaimana fungsi range bekerja?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_flow"]}
+{"query_id": "python_flow_q2", "query": "Bagaimana menghentikan perulangan sebelum selesai?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_flow"]}
+{"query_id": "python_flow_q3", "query": "Bagaimana mendefinisikan parameter fungsi dengan nilai bawaan?", "topic": "python", "split": "validation", "relevant_doc_ids": ["python_flow"]}
+{"query_id": "python_ds_q1", "query": "Apa perbedaan list dan tuple?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_ds"]}
+{"query_id": "python_ds_q2", "query": "Bagaimana menghapus nilai duplikat dalam kumpulan data?", "topic": "python", "split": "validation", "relevant_doc_ids": ["python_ds"]}
+{"query_id": "python_ds_q3", "query": "Kapan dictionary lebih sesuai daripada list untuk pencarian berdasarkan kunci?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_ds"]}
+{"query_id": "python_modules_q1", "query": "Apa fungsi import pada Python?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_modules"]}
+{"query_id": "python_modules_q2", "query": "Bagaimana membuat kode dapat digunakan kembali dari file lain?", "topic": "python", "split": "validation", "relevant_doc_ids": ["python_modules"]}
+{"query_id": "python_modules_q3", "query": "Apa tujuan pengecekan __name__ == '__main__'?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_modules"]}
+{"query_id": "python_io_q1", "query": "Bagaimana menggunakan f-string?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_io"]}
+{"query_id": "python_io_q2", "query": "Mengapa file sebaiknya dibuka dengan with?", "topic": "python", "split": "validation", "relevant_doc_ids": ["python_io"]}
+{"query_id": "python_io_q3", "query": "Bagaimana menyimpan data terstruktur sebagai JSON di Python?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_io"]}
+{"query_id": "python_errors_q1", "query": "Apa perbedaan syntax error dan exception?", "topic": "python", "split": "validation", "relevant_doc_ids": ["python_errors"]}
+{"query_id": "python_errors_q2", "query": "Bagaimana menangani kegagalan saat program berjalan tanpa langsung berhenti?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_errors"]}
+{"query_id": "python_errors_q3", "query": "Kapan blok finally akan dijalankan?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_errors"]}
+{"query_id": "python_classes_q1", "query": "Apa itu inheritance dalam Python?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_classes"]}
+{"query_id": "python_classes_q2", "query": "Bagaimana kelas turunan mendefinisikan ulang perilaku dari kelas induk?", "topic": "python", "split": "validation", "relevant_doc_ids": ["python_classes"]}
+{"query_id": "python_classes_q3", "query": "Apa perbedaan atribut kelas dan atribut instance?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_classes"]}
+{"query_id": "python_stdlib_q1", "query": "Apa kegunaan modul math?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_stdlib"]}
+{"query_id": "python_stdlib_q2", "query": "Bagaimana melakukan operasi sistem operasi dari Python?", "topic": "python", "split": "validation", "relevant_doc_ids": ["python_stdlib"]}
+{"query_id": "python_stdlib_q3", "query": "Bagaimana mengukur waktu eksekusi sebuah potongan kode dengan modul standar?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_stdlib"]}
+{"query_id": "python_venv_q1", "query": "Apa itu virtual environment?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_venv"]}
+{"query_id": "python_venv_q2", "query": "Bagaimana mengisolasi versi dependency antarproyek Python?", "topic": "python", "split": "validation", "relevant_doc_ids": ["python_venv"]}
+{"query_id": "python_venv_q3", "query": "Bagaimana merekam paket yang terpasang agar lingkungan bisa direproduksi?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_venv"]}
+{"query_id": "python_iter_q1", "query": "Apa fungsi itertools.chain?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_iter"]}
+{"query_id": "python_iter_q2", "query": "Bagaimana menghasilkan kombinasi tanpa menulis perulangan bersarang sendiri?", "topic": "python", "split": "validation", "relevant_doc_ids": ["python_iter"]}
+{"query_id": "python_iter_q3", "query": "Bagaimana groupby berbeda dari pengelompokan SQL?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_iter"]}
+{"query_id": "python_collections_q1", "query": "Apa kegunaan Counter?", "topic": "python", "split": "validation", "relevant_doc_ids": ["python_collections"]}
+{"query_id": "python_collections_q2", "query": "Struktur data apa yang efisien untuk menambah dan menghapus elemen dari kedua ujung?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_collections"]}
+{"query_id": "python_collections_q3", "query": "Bagaimana defaultdict menangani kunci yang belum tersedia?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_collections"]}
+{"query_id": "python_typing_q1", "query": "Apa fungsi type hint?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_typing"]}
+{"query_id": "python_typing_q2", "query": "Bagaimana menunjukkan fungsi menerima string atau None?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_typing"]}
+{"query_id": "python_typing_q3", "query": "Apakah anotasi tipe secara otomatis memvalidasi nilai saat runtime?", "topic": "python", "split": "validation", "relevant_doc_ids": ["python_typing"]}
+{"query_id": "python_json_q1", "query": "Apa perbedaan json.loads dan json.dumps?", "topic": "python", "split": "validation", "relevant_doc_ids": ["python_json"]}
+{"query_id": "python_json_q2", "query": "Bagaimana mengubah objek JSON dari file menjadi data Python?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_json"]}
+{"query_id": "python_json_q3", "query": "Apa yang terjadi jika tipe objek tidak didukung encoder JSON?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_json"]}
+{"query_id": "python_path_q1", "query": "Apa fungsi Path pada pathlib?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_path"]}
+{"query_id": "python_path_q2", "query": "Bagaimana membuat path lintas sistem operasi tanpa menggabungkan string manual?", "topic": "python", "split": "validation", "relevant_doc_ids": ["python_path"]}
+{"query_id": "python_path_q3", "query": "Bagaimana mencari semua file berdasarkan pola pada direktori?", "topic": "python", "split": "test", "relevant_doc_ids": ["python_path"]}
+{"query_id": "sql_select_q1", "query": "Apa fungsi SELECT dan WHERE?", "topic": "sql", "split": "validation", "relevant_doc_ids": ["sql_select"]}
+{"query_id": "sql_select_q2", "query": "Bagaimana menampilkan baris yang memenuhi kondisi tertentu?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_select"]}
+{"query_id": "sql_select_q3", "query": "Bagaimana mengurutkan hasil query dan menghilangkan duplikat?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_select"]}
+{"query_id": "sql_join_q1", "query": "Apa perbedaan INNER JOIN dan LEFT JOIN?", "topic": "sql", "split": "validation", "relevant_doc_ids": ["sql_join"]}
+{"query_id": "sql_join_q2", "query": "Bagaimana tetap menampilkan baris dari tabel kiri meskipun tidak ada pasangan?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_join"]}
+{"query_id": "sql_join_q3", "query": "Mengapa nama kolom pada join kadang perlu diberi kualifikasi nama tabel?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_join"]}
+{"query_id": "sql_agg_q1", "query": "Apa fungsi GROUP BY?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_agg"]}
+{"query_id": "sql_agg_q2", "query": "Bagaimana mencari nilai terbesar per kelompok?", "topic": "sql", "split": "validation", "relevant_doc_ids": ["sql_agg"]}
+{"query_id": "sql_agg_q3", "query": "Apa perbedaan WHERE dan HAVING dalam agregasi?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_agg"]}
+{"query_id": "sql_insert_q1", "query": "Bagaimana memasukkan baris ke tabel?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_insert"]}
+{"query_id": "sql_insert_q2", "query": "Bagaimana menentukan kolom tujuan saat menambahkan data?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_insert"]}
+{"query_id": "sql_insert_q3", "query": "Apa peran COPY dalam memuat banyak data dari file?", "topic": "sql", "split": "validation", "relevant_doc_ids": ["sql_insert"]}
+{"query_id": "sql_update_q1", "query": "Apa fungsi UPDATE?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_update"]}
+{"query_id": "sql_update_q2", "query": "Bagaimana mengubah nilai suatu kolom hanya untuk baris yang memenuhi kondisi?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_update"]}
+{"query_id": "sql_update_q3", "query": "Apa risiko menjalankan UPDATE tanpa WHERE?", "topic": "sql", "split": "validation", "relevant_doc_ids": ["sql_update"]}
+{"query_id": "sql_delete_q1", "query": "Apa fungsi DELETE?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_delete"]}
+{"query_id": "sql_delete_q2", "query": "Bagaimana menghapus beberapa baris tanpa menghapus tabel?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_delete"]}
+{"query_id": "sql_delete_q3", "query": "Apa akibat DELETE tanpa kondisi?", "topic": "sql", "split": "validation", "relevant_doc_ids": ["sql_delete"]}
+{"query_id": "sql_fk_q1", "query": "Apa fungsi foreign key?", "topic": "sql", "split": "validation", "relevant_doc_ids": ["sql_fk"]}
+{"query_id": "sql_fk_q2", "query": "Bagaimana mencegah sebuah baris merujuk data yang tidak ada?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_fk"]}
+{"query_id": "sql_fk_q3", "query": "Bagaimana database menjaga integritas referensial antar tabel?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_fk"]}
+{"query_id": "sql_tx_q1", "query": "Apa fungsi COMMIT dan ROLLBACK?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_tx"]}
+{"query_id": "sql_tx_q2", "query": "Bagaimana memastikan dua perubahan saldo berhasil bersama atau batal bersama?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_tx"]}
+{"query_id": "sql_tx_q3", "query": "Kapan menggunakan SAVEPOINT?", "topic": "sql", "split": "validation", "relevant_doc_ids": ["sql_tx"]}
+{"query_id": "sql_view_q1", "query": "Apa itu VIEW dalam SQL?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_view"]}
+{"query_id": "sql_view_q2", "query": "Bagaimana menyimpan definisi query agar dapat dipakai seperti tabel?", "topic": "sql", "split": "validation", "relevant_doc_ids": ["sql_view"]}
+{"query_id": "sql_view_q3", "query": "Mengapa view membantu menyederhanakan query yang sering digunakan?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_view"]}
+{"query_id": "sql_window_q1", "query": "Apa itu window function?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_window"]}
+{"query_id": "sql_window_q2", "query": "Bagaimana menghitung rata-rata kelompok tanpa menggabungkan semua baris menjadi satu?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_window"]}
+{"query_id": "sql_window_q3", "query": "Apa peran PARTITION BY dan ORDER BY pada OVER?", "topic": "sql", "split": "validation", "relevant_doc_ids": ["sql_window"]}
+{"query_id": "sql_index_q1", "query": "Apa fungsi index database?", "topic": "sql", "split": "validation", "relevant_doc_ids": ["sql_index"]}
+{"query_id": "sql_index_q2", "query": "Mengapa pencarian baris bisa lebih cepat dengan indeks?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_index"]}
+{"query_id": "sql_index_q3", "query": "Apa biaya tambahan indeks saat terjadi perubahan tabel?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_index"]}
+{"query_id": "sql_constraints_q1", "query": "Apa perbedaan PRIMARY KEY dan UNIQUE?", "topic": "sql", "split": "validation", "relevant_doc_ids": ["sql_constraints"]}
+{"query_id": "sql_constraints_q2", "query": "Bagaimana menjamin nilai kolom tidak kosong atau berada dalam rentang tertentu?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_constraints"]}
+{"query_id": "sql_constraints_q3", "query": "Kapan CHECK constraint tidak cocok untuk memvalidasi data dari baris lain?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_constraints"]}
+{"query_id": "sql_explain_q1", "query": "Apa fungsi EXPLAIN?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_explain"]}
+{"query_id": "sql_explain_q2", "query": "Bagaimana melihat rencana eksekusi yang dipilih database?", "topic": "sql", "split": "validation", "relevant_doc_ids": ["sql_explain"]}
+{"query_id": "sql_explain_q3", "query": "Apa perbedaan EXPLAIN dan EXPLAIN ANALYZE?", "topic": "sql", "split": "test", "relevant_doc_ids": ["sql_explain"]}
+{"query_id": "web_functions_q1", "query": "Apa itu arrow function?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_functions"]}
+{"query_id": "web_functions_q2", "query": "Bagaimana sebuah fungsi mengakses variabel di scope luarnya?", "topic": "web", "split": "validation", "relevant_doc_ids": ["web_functions"]}
+{"query_id": "web_functions_q3", "query": "Apa yang dimaksud closure dalam JavaScript?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_functions"]}
+{"query_id": "web_grammar_q1", "query": "Apa perbedaan let dan const?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_grammar"]}
+{"query_id": "web_grammar_q2", "query": "Bagaimana aturan scope variabel JavaScript?", "topic": "web", "split": "validation", "relevant_doc_ids": ["web_grammar"]}
+{"query_id": "web_grammar_q3", "query": "Apa perbedaan undefined dan null?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_grammar"]}
+{"query_id": "web_loops_q1", "query": "Apa fungsi for dan while?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_loops"]}
+{"query_id": "web_loops_q2", "query": "Bagaimana melewati satu iterasi tanpa mengakhiri perulangan?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_loops"]}
+{"query_id": "web_loops_q3", "query": "Apa perbedaan for...in dan for...of?", "topic": "web", "split": "validation", "relevant_doc_ids": ["web_loops"]}
+{"query_id": "web_objects_q1", "query": "Bagaimana mengakses properti object?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_objects"]}
+{"query_id": "web_objects_q2", "query": "Bagaimana menambahkan perilaku berupa method pada sebuah object?", "topic": "web", "split": "validation", "relevant_doc_ids": ["web_objects"]}
+{"query_id": "web_objects_q3", "query": "Apa kegunaan getter dan setter pada object JavaScript?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_objects"]}
+{"query_id": "web_classes_q1", "query": "Apa kegunaan constructor?", "topic": "web", "split": "validation", "relevant_doc_ids": ["web_classes"]}
+{"query_id": "web_classes_q2", "query": "Bagaimana membuat kelas turunan menggunakan extends?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_classes"]}
+{"query_id": "web_classes_q3", "query": "Bagaimana private fields membatasi akses anggota kelas?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_classes"]}
+{"query_id": "web_promises_q1", "query": "Apa itu Promise?", "topic": "web", "split": "validation", "relevant_doc_ids": ["web_promises"]}
+{"query_id": "web_promises_q2", "query": "Bagaimana menangani operasi asynchronous yang gagal?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_promises"]}
+{"query_id": "web_promises_q3", "query": "Bagaimana menyusun beberapa operasi async yang saling bergantung?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_promises"]}
+{"query_id": "web_modules_q1", "query": "Apa fungsi export dan import di JavaScript?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_modules"]}
+{"query_id": "web_modules_q2", "query": "Bagaimana membagi aplikasi ke beberapa file modul?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_modules"]}
+{"query_id": "web_modules_q3", "query": "Bagaimana dynamic import berbeda dari static import?", "topic": "web", "split": "validation", "relevant_doc_ids": ["web_modules"]}
+{"query_id": "web_http_methods_q1", "query": "Apa perbedaan GET dan POST?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_http_methods"]}
+{"query_id": "web_http_methods_q2", "query": "Metode HTTP apa yang digunakan untuk menghapus resource?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_http_methods"]}
+{"query_id": "web_http_methods_q3", "query": "Apa arti metode HTTP yang idempotent?", "topic": "web", "split": "validation", "relevant_doc_ids": ["web_http_methods"]}
+{"query_id": "web_http_status_q1", "query": "Apa arti status HTTP 404?", "topic": "web", "split": "validation", "relevant_doc_ids": ["web_http_status"]}
+{"query_id": "web_http_status_q2", "query": "Bagaimana membedakan kesalahan klien dan server dari kode respons?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_http_status"]}
+{"query_id": "web_http_status_q3", "query": "Apa perbedaan 401 dan 403?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_http_status"]}
+{"query_id": "web_cors_q1", "query": "Apa itu CORS?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_cors"]}
+{"query_id": "web_cors_q2", "query": "Mengapa browser dapat menolak request lintas origin?", "topic": "web", "split": "validation", "relevant_doc_ids": ["web_cors"]}
+{"query_id": "web_cors_q3", "query": "Kapan browser mengirim preflight request?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_cors"]}
+{"query_id": "web_cookies_q1", "query": "Apa kegunaan HTTP cookie?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_cookies"]}
+{"query_id": "web_cookies_q2", "query": "Bagaimana server menyimpan informasi sesi pada browser?", "topic": "web", "split": "validation", "relevant_doc_ids": ["web_cookies"]}
+{"query_id": "web_cookies_q3", "query": "Apa fungsi atribut Secure dan HttpOnly?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_cookies"]}
+{"query_id": "web_fetch_q1", "query": "Bagaimana menggunakan fetch untuk mengambil JSON?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_fetch"]}
+{"query_id": "web_fetch_q2", "query": "Apakah fetch otomatis menolak promise ketika server mengirim 404?", "topic": "web", "split": "validation", "relevant_doc_ids": ["web_fetch"]}
+{"query_id": "web_fetch_q3", "query": "Bagaimana membatalkan permintaan fetch yang sedang berlangsung?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_fetch"]}
+{"query_id": "web_events_q1", "query": "Apa fungsi addEventListener?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_events"]}
+{"query_id": "web_events_q2", "query": "Bagaimana menangani klik tombol menggunakan JavaScript?", "topic": "web", "split": "test", "relevant_doc_ids": ["web_events"]}
+{"query_id": "web_events_q3", "query": "Bagaimana event bubbling memungkinkan delegasi event?", "topic": "web", "split": "validation", "relevant_doc_ids": ["web_events"]}

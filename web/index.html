@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F1F5F9">
+  <title>Wawancara Lagi — Interview Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/tailwind.css">
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+</head>
+<body class="min-h-screen bg-slate-100 font-sans text-slate-900 antialiased">
+  <div class="flex min-h-screen">
+    <aside class="fixed inset-y-0 left-0 z-30 flex w-[min(340px,calc(100vw-40px))] -translate-x-full flex-col justify-between overflow-y-auto border-r-2 border-slate-200 bg-white p-5 shadow-2xl transition-transform duration-200 lg:static lg:z-auto lg:w-[340px] lg:translate-x-0 lg:shrink-0 lg:shadow-none" id="sidebar" aria-label="Pengaturan wawancara">
+      <div>
+        <a class="flex items-center gap-3 border-b-2 border-slate-100 pb-5 text-inherit no-underline" href="/" aria-label="Wawancara Lagi, beranda">
+          <span class="flex h-11 w-11 items-center justify-center rounded-xl border border-emerald-600 bg-gradient-to-br from-emerald-700 to-emerald-900 text-white shadow-md shadow-emerald-900/20"><i data-lucide="audio-lines" class="h-5 w-5"></i></span>
+          <span class="flex min-w-0 flex-col gap-1">
+            <strong class="flex flex-wrap items-center gap-2 text-sm font-extrabold tracking-tight text-slate-900">Wawancara Lagi <i class="rounded border border-emerald-600/20 bg-emerald-100 px-1.5 py-0.5 font-mono text-[9px] font-bold not-italic text-emerald-800">RAG v2.0</i></strong>
+            <small class="text-[11px] font-medium text-slate-500">AI Interview Practice</small>
+          </span>
+        </a>
+
+        <div class="mb-4 mt-7 text-[11px] font-bold uppercase tracking-wider text-slate-500">Persiapan sesi</div>
+        <section class="flex flex-col gap-4">
+          <div>
+            <label class="mb-1.5 block text-[11px] font-bold uppercase tracking-wide text-slate-600" for="topic">Topik wawancara</label>
+            <div class="flex items-center gap-2 rounded-xl border-2 border-slate-200 bg-slate-50/70 p-2.5 transition-all hover:bg-white focus-within:border-emerald-800 focus-within:ring-4 focus-within:ring-emerald-800/10">
+              <span class="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-emerald-50 text-emerald-800"><i data-lucide="code-2" class="h-4 w-4"></i></span>
+              <select id="topic" class="min-w-0 flex-1 appearance-none bg-transparent text-xs font-bold text-slate-800 outline-none">
+                <option value="python">Python &amp; OOP</option>
+                <option value="sql">Database &amp; SQL</option>
+                <option value="web">Web Development</option>
+              </select>
+              <i data-lucide="chevron-down" class="h-4 w-4 shrink-0 text-slate-400"></i>
+            </div>
+          </div>
+          <div>
+            <label class="mb-1.5 block text-[11px] font-bold uppercase tracking-wide text-slate-600" for="level">Tingkat kesulitan</label>
+            <div class="flex items-center gap-2 rounded-xl border-2 border-slate-200 bg-slate-50/70 p-2.5 transition-all hover:bg-white focus-within:border-emerald-800 focus-within:ring-4 focus-within:ring-emerald-800/10">
+              <span class="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-emerald-50 text-emerald-800"><i data-lucide="chart-no-axes-column-increasing" class="h-4 w-4"></i></span>
+              <select id="level" class="min-w-0 flex-1 appearance-none bg-transparent text-xs font-bold text-slate-800 outline-none">
+                <option>Beginner</option>
+                <option selected>Intermediate</option>
+                <option>Advanced</option>
+              </select>
+              <span id="difficulty-bars" class="flex items-end gap-1" aria-hidden="true"><i class="h-1.5 w-3 rounded-full bg-emerald-700"></i><i class="h-2 w-3 rounded-full bg-emerald-700"></i><i class="h-2.5 w-3 rounded-full bg-slate-200"></i></span>
+            </div>
+          </div>
+          <div>
+            <label class="mb-1.5 block text-[11px] font-bold uppercase tracking-wide text-slate-600" for="count">Jumlah pertanyaan</label>
+            <div class="flex items-center gap-2 rounded-xl border-2 border-slate-200 bg-slate-50/70 p-2.5 transition-all hover:bg-white focus-within:border-emerald-800 focus-within:ring-4 focus-within:ring-emerald-800/10">
+              <span class="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-emerald-50 font-mono text-[10px] font-bold text-emerald-800">01</span>
+              <select id="count" class="min-w-0 flex-1 appearance-none bg-transparent text-xs font-bold text-slate-800 outline-none">
+                <option>1</option><option>3</option><option selected>5</option><option>10</option>
+              </select>
+              <i data-lucide="chevron-down" class="h-4 w-4 shrink-0 text-slate-400"></i>
+            </div>
+          </div>
+
+          <section class="space-y-3.5 rounded-xl border-2 border-slate-200 bg-slate-50 p-3.5">
+            <div class="flex items-center gap-2">
+              <i data-lucide="database" class="h-4 w-4 text-emerald-800"></i>
+              <strong class="text-xs font-extrabold text-slate-900">Konfigurasi RAG</strong>
+              <span id="rag-state" class="ml-auto rounded-full border border-emerald-700/20 bg-emerald-100 px-2 py-0.5 font-mono text-[9px] font-bold text-emerald-800">CHECKING</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 text-[11px] text-slate-600">
+              <span class="inline-flex items-center gap-2"><i class="h-2 w-2 rounded-full bg-emerald-600"></i>Knowledge Base</span>
+              <strong id="kb-state" class="font-semibold text-slate-800">Memuat…</strong>
+            </div>
+            <div class="flex items-center justify-between gap-2 border-t border-slate-200 pt-2 font-mono text-[10px] text-slate-600">
+              <span id="config-mode">Retrieval memuat…</span><strong id="config-k" class="font-semibold">Top-K: —</strong>
+            </div>
+            <p id="config" class="m-0 break-words rounded-lg border border-slate-200 bg-white p-2 font-mono text-[9px] leading-relaxed text-slate-500">Memuat konfigurasi…</p>
+          </section>
+
+          <button id="start" class="group flex w-full items-center justify-between rounded-xl border border-emerald-900 border-b-4 bg-emerald-800 px-4 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-900/20 transition-all hover:bg-emerald-900 active:translate-y-0.5 active:border-b-0 disabled:cursor-not-allowed disabled:opacity-50" disabled>
+            <span>Mulai wawancara</span><i data-lucide="arrow-right" class="start-arrow h-4 w-4 transition-transform group-hover:translate-x-1"></i>
+          </button>
+          <div class="-mt-2 text-center font-mono text-[10px] text-slate-500">Estimasi durasi sesi: <strong id="duration-estimate" class="font-semibold text-slate-700">~15 menit</strong></div>
+        </section>
+      </div>
+
+      <div class="mt-8">
+        <div class="flex items-start gap-2.5 rounded-xl border border-slate-200 bg-slate-50 p-3 text-xs leading-relaxed text-slate-600">
+          <i data-lucide="shield-check" class="mt-0.5 h-4 w-4 shrink-0 text-emerald-800"></i>
+          <span>Latihan pribadi.<br><strong class="font-semibold text-slate-800">Hindari memasukkan informasi sensitif.</strong></span>
+        </div>
+        <div class="mt-3 font-mono text-[9px] text-slate-400">Practice. Improve. Get Hired.</div>
+      </div>
+    </aside>
+
+    <main class="flex min-h-screen min-w-0 flex-1 flex-col">
+      <header class="sticky top-0 z-20 flex h-14 shrink-0 items-center justify-between gap-3 border-b-2 border-slate-200 bg-white/90 px-4 backdrop-blur-md sm:px-6">
+        <div class="flex min-w-0 items-center gap-2 text-[10px] text-slate-500 sm:gap-2.5">
+          <i data-lucide="folder-kanban" class="h-4 w-4 shrink-0 text-slate-500"></i><span class="hidden sm:inline">Workspace</span><span class="text-slate-300">/</span>
+          <strong class="flex items-center gap-1.5 truncate font-bold text-slate-700"><i data-lucide="terminal-square" class="h-3.5 w-3.5"></i>Interview Session</strong>
+          <button id="session-id" class="hidden rounded-md border border-slate-300 bg-slate-100 px-2 py-0.5 font-mono text-[9px] font-bold text-slate-700 transition-colors hover:border-emerald-700 hover:text-emerald-800 sm:inline-flex" type="button" title="Salin ID sesi">#SES-READY</button>
+        </div>
+        <div class="flex shrink-0 items-center gap-2">
+          <span class="hidden items-center gap-1.5 rounded-lg border border-emerald-300 bg-emerald-50 px-2.5 py-1 font-mono text-[9px] font-bold text-emerald-800 sm:inline-flex"><i class="h-2 w-2 animate-pulse rounded-full bg-emerald-600"></i>RAG: <strong id="rag-telemetry">CHECKING</strong></span>
+          <span class="hidden items-center gap-1.5 rounded-lg border border-slate-300 bg-slate-100 px-2.5 py-1 font-mono text-[9px] font-bold text-slate-700 md:inline-flex"><i class="h-2 w-2 rounded-full bg-emerald-600"></i>EVALUATOR: <strong id="evaluator-telemetry">ONLINE</strong></span>
+          <span id="session-status" class="hidden items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-2 py-1 font-mono text-[9px] text-slate-600 sm:inline-flex"><i class="status-dot h-2 w-2 rounded-full bg-slate-400"></i>Siap dimulai</span>
+          <button id="settings-toggle" class="inline-grid h-9 w-9 place-items-center rounded-lg border-2 border-slate-200 bg-white text-slate-700 transition-colors hover:border-slate-300 lg:hidden" type="button" aria-label="Buka pengaturan sesi" aria-expanded="false" aria-controls="sidebar">
+            <i data-lucide="panel-left" class="h-4 w-4"></i>
+          </button>
+        </div>
+      </header>
+
+      <section class="flex flex-col justify-between gap-4 px-4 pb-4 pt-5 sm:px-6 lg:flex-row lg:items-end lg:px-8 lg:pt-7">
+        <div class="min-w-0">
+          <div class="mb-2 inline-flex items-center gap-1.5 rounded-md bg-emerald-100/80 px-2.5 py-1 font-mono text-[9px] font-bold tracking-wider text-emerald-900"><i class="h-1.5 w-1.5 rounded-full bg-emerald-600"></i>TECHNICAL INTERVIEW <span>•</span><span id="heading-topic">PYTHON &amp; OOP</span></div>
+          <h1 id="session-title" class="m-0 text-2xl font-extrabold tracking-tight text-slate-900 lg:text-3xl">Ruang latihanmu</h1>
+          <p id="session-subtitle" class="mb-0 mt-1.5 text-xs text-slate-500">Pilih pengaturan sesi, lalu mulai latihan wawancara teknis.</p>
+        </div>
+        <div class="w-full rounded-xl border-2 border-slate-200 bg-white p-3 shadow-sm lg:w-[280px] lg:shrink-0" aria-live="polite">
+          <div class="mb-2 flex items-center justify-between gap-2 font-mono text-[9px] font-bold">
+            <span id="progress-text" class="truncate text-slate-600">Belum dimulai</span><span id="session-timer" class="text-slate-500">00:00</span><span id="progress-percent" class="text-emerald-800">0%</span>
+          </div>
+          <div class="flex h-2 gap-1.5" id="progress-segments" role="progressbar" aria-label="Progres wawancara" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i class="flex-1 rounded-full bg-slate-200"></i><i class="flex-1 rounded-full bg-slate-200"></i><i class="flex-1 rounded-full bg-slate-200"></i><i class="flex-1 rounded-full bg-slate-200"></i><i class="flex-1 rounded-full bg-slate-200"></i></div>
+          <div class="mt-1.5 text-right font-mono text-[8px] text-slate-400"><span id="progress-step">0 / 5 SELESAI</span></div>
+          <div id="progress-bar" hidden><span id="progress-fill"></span></div>
+        </div>
+      </section>
+
+      <section class="grid grid-cols-2 gap-2.5 px-3 pb-3 sm:px-6 lg:grid-cols-4 lg:gap-3 lg:px-8" aria-label="Ringkasan konfigurasi sesi">
+        <article class="flex min-w-0 items-start gap-2.5 rounded-xl border-2 border-slate-200 bg-white p-3 shadow-sm"><span class="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-emerald-50 text-emerald-800"><i data-lucide="code-2" class="h-4 w-4"></i></span><div class="min-w-0"><small class="block text-[8px] font-bold uppercase tracking-wide text-slate-400">Topik fokus</small><strong id="spec-topic" class="mt-1 block truncate text-[10px] font-bold text-slate-800">Python &amp; OOP</strong></div></article>
+        <article class="flex min-w-0 items-start gap-2.5 rounded-xl border-2 border-slate-200 bg-white p-3 shadow-sm"><span class="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-emerald-50 text-emerald-800"><i data-lucide="chart-no-axes-column-increasing" class="h-4 w-4"></i></span><div class="min-w-0"><small class="block text-[8px] font-bold uppercase tracking-wide text-slate-400">Level &amp; format</small><strong id="spec-level" class="mt-1 block truncate text-[10px] font-bold text-slate-800">Intermediate · Teknis</strong></div></article>
+        <article class="flex min-w-0 items-start gap-2.5 rounded-xl border-2 border-slate-200 bg-white p-3 shadow-sm"><span class="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-emerald-50 text-emerald-800"><i data-lucide="library" class="h-4 w-4"></i></span><div class="min-w-0"><small class="block text-[8px] font-bold uppercase tracking-wide text-slate-400">Sumber referensi</small><strong class="mt-1 block truncate text-[10px] font-bold text-slate-800">RAG Knowledge Base</strong></div></article>
+        <article class="flex min-w-0 items-start gap-2.5 rounded-xl border-2 border-slate-200 bg-white p-3 shadow-sm"><span class="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-emerald-50 text-emerald-800"><i data-lucide="target" class="h-4 w-4"></i></span><div class="min-w-0"><small class="block text-[8px] font-bold uppercase tracking-wide text-slate-400">Target evaluasi</small><strong class="mt-1 block truncate text-[10px] font-bold text-slate-800">Akurasi &amp; struktur</strong></div></article>
+      </section>
+
+      <div class="flex min-h-10 items-center justify-between border-y border-slate-200 bg-white/60 px-4 sm:px-6 lg:px-8" id="session-toolbar" hidden>
+        <span id="topic-chip" class="font-mono text-[10px] text-slate-600"></span>
+        <div class="flex items-center gap-3">
+          <button id="continue" class="text-[10px] font-bold text-emerald-800 hover:underline" type="button" hidden>Lanjutkan sesi</button>
+          <button id="pause" class="text-[10px] font-bold text-emerald-800 hover:underline" type="button" hidden>Jeda</button>
+          <button id="end" class="text-[10px] font-bold text-red-700 hover:underline" type="button" hidden>Akhiri sesi</button>
+          <button id="restart" class="text-[10px] font-bold text-emerald-800 hover:underline" type="button" hidden>Mulai ulang</button>
+        </div>
+      </div>
+
+      <section class="min-h-[240px] flex-1 overflow-hidden px-3 sm:px-6 lg:px-8" id="conversation" aria-label="Percakapan wawancara">
+        <div id="messages" class="mx-auto h-full min-h-[240px] max-h-[calc(100dvh-420px)] w-full max-w-5xl overflow-y-auto py-4" aria-live="polite" aria-relevant="additions text">
+          <div class="mx-auto max-w-5xl" id="welcome">
+            <div class="mb-4 flex items-end justify-between gap-4">
+              <div><span class="font-mono text-[9px] font-bold tracking-widest text-emerald-700">SESSION WORKFLOW</span><h2 class="mb-0 mt-1 text-xl font-extrabold tracking-tight text-slate-900">Ruang latihan, siap beraksi.</h2><p class="mb-0 mt-1 text-[11px] leading-relaxed text-slate-500">Simulasi teknis dengan pertanyaan adaptif dan evaluasi transparan dari referensi.</p></div>
+              <span class="hidden shrink-0 items-center gap-1.5 rounded-lg border border-emerald-200 bg-emerald-50 px-2 py-1.5 font-mono text-[8px] font-bold text-emerald-800 sm:inline-flex"><i class="h-1.5 w-1.5 rounded-full bg-emerald-600"></i>WORKSPACE READY</span>
+            </div>
+            <div class="mb-4 grid grid-cols-1 gap-3 md:grid-cols-3">
+              <article class="rounded-2xl border-2 border-slate-200 bg-white p-4 shadow-sm transition-colors hover:border-emerald-700/50"><div class="mb-3 flex items-center justify-between"><span class="font-mono text-[10px] font-bold text-emerald-700">01</span><i data-lucide="messages-square" class="h-4 w-4 text-emerald-800"></i></div><strong class="block text-xs font-extrabold text-slate-900">Pertanyaan adaptif</strong><p class="mb-0 mt-1 text-[10px] leading-relaxed text-slate-500">Disesuaikan dengan topik dan levelmu.</p></article>
+              <article class="rounded-2xl border-2 border-slate-200 bg-white p-4 shadow-sm transition-colors hover:border-emerald-700/50"><div class="mb-3 flex items-center justify-between"><span class="font-mono text-[10px] font-bold text-emerald-700">02</span><i data-lucide="scan-eye" class="h-4 w-4 text-emerald-800"></i></div><strong class="block text-xs font-extrabold text-slate-900">Analisis real-time</strong><p class="mb-0 mt-1 text-[10px] leading-relaxed text-slate-500">Jawaban dinilai saat kamu berlatih.</p></article>
+              <article class="rounded-2xl border-2 border-slate-200 bg-white p-4 shadow-sm transition-colors hover:border-emerald-700/50"><div class="mb-3 flex items-center justify-between"><span class="font-mono text-[10px] font-bold text-emerald-700">03</span><i data-lucide="files" class="h-4 w-4 text-emerald-800"></i></div><strong class="block text-xs font-extrabold text-slate-900">Evaluasi berbasis RAG</strong><p class="mb-0 mt-1 text-[10px] leading-relaxed text-slate-500">Referensi tepercaya menyertai hasil.</p></article>
+            </div>
+            <div class="grid grid-cols-1 gap-3 lg:grid-cols-12">
+              <section class="rounded-2xl border-2 border-slate-200 bg-white p-4 shadow-sm lg:col-span-7">
+                <div class="mb-4 flex items-center justify-between"><strong class="text-xs font-extrabold text-slate-900">Rubrik penilaian AI</strong><span class="font-mono text-[8px] font-bold text-slate-400">BOBOT NILAI</span></div>
+                <div class="space-y-3">
+                  <div><div class="mb-1 flex justify-between text-[10px] text-slate-600"><span>Akurasi konsep</span><strong class="font-mono text-emerald-800">40%</strong></div><div class="h-1.5 overflow-hidden rounded-full bg-slate-200"><span class="block h-full w-[40%] rounded-full bg-emerald-600"></span></div></div>
+                  <div><div class="mb-1 flex justify-between text-[10px] text-slate-600"><span>Struktur &amp; kejelasan</span><strong class="font-mono text-emerald-800">35%</strong></div><div class="h-1.5 overflow-hidden rounded-full bg-slate-200"><span class="block h-full w-[35%] rounded-full bg-emerald-600"></span></div></div>
+                  <div><div class="mb-1 flex justify-between text-[10px] text-slate-600"><span>Best practices &amp; edge cases</span><strong class="font-mono text-emerald-800">25%</strong></div><div class="h-1.5 overflow-hidden rounded-full bg-slate-200"><span class="block h-full w-[25%] rounded-full bg-emerald-600"></span></div></div>
+                </div>
+              </section>
+              <section class="flex flex-col justify-between gap-3 rounded-2xl border-2 border-emerald-900 bg-emerald-950 p-4 text-white shadow-sm lg:col-span-5">
+                <div><div class="flex items-center justify-between"><span class="font-mono text-[8px] font-bold tracking-widest text-emerald-300">PREVIEW PERTANYAAN AWAL</span><i data-lucide="sparkles" class="h-4 w-4 text-emerald-300"></i></div><p class="mb-0 mt-3 text-xs font-semibold leading-relaxed">“Apa perbedaan antara <code class="rounded bg-emerald-900 px-1.5 py-0.5 font-mono text-emerald-100">list</code> dan <code class="rounded bg-emerald-900 px-1.5 py-0.5 font-mono text-emerald-100">tuple</code> di Python, dan kapan kamu memilih salah satunya?”</p></div>
+                <button id="sample-toggle" class="inline-flex w-fit items-center gap-2 rounded-lg bg-emerald-700 px-3.5 py-2 text-[10px] font-bold text-white transition-colors hover:bg-emerald-600" type="button" aria-expanded="false"><i data-lucide="eye" class="h-3.5 w-3.5"></i>Lihat contoh pertanyaan</button>
+                <div id="sample-question" class="rounded-lg border border-emerald-800 bg-emerald-900/60 p-3 text-[10px] leading-relaxed text-emerald-50" hidden><span class="font-mono text-[8px] font-bold tracking-wider text-emerald-300">CONTOH · PYTHON &amp; OOP</span><p class="mb-0 mt-1.5">Jelaskan perbedaan <code>list</code> dan <code>tuple</code>, lalu berikan contoh kapan kamu memilih salah satunya.</p></div>
+              </section>
+            </div>
+            <div class="mt-4 flex items-center gap-2 text-[10px] text-slate-500"><i class="h-1.5 w-1.5 rounded-full bg-emerald-600"></i>Pilih konfigurasi sesi di panel kiri untuk memulai<span class="ml-auto hidden gap-1 sm:flex"><kbd class="rounded border border-slate-300 bg-white px-1.5 py-0.5 font-mono text-[9px] text-slate-600">⌘</kbd><kbd class="rounded border border-slate-300 bg-white px-1.5 py-0.5 font-mono text-[9px] text-slate-600">↵</kbd></span></div>
+          </div>
+        </div>
+      </section>
+
+      <div id="error" class="mx-auto mb-2 w-[calc(100%-24px)] max-w-5xl rounded-lg border border-red-200 bg-red-50 px-3 py-2 text-[11px] text-red-800" role="alert" hidden></div>
+      <form id="form" class="sticky bottom-0 z-10 bg-slate-100/90 px-3 pb-3 pt-2 backdrop-blur-md sm:px-6 sm:pb-5">
+        <label class="sr-only" for="answer">Jawaban wawancara</label>
+        <div class="mx-auto max-w-5xl overflow-hidden rounded-2xl border-2 border-slate-300 bg-white shadow-[0_-4px_24px_-4px_rgba(15,23,42,0.08)] transition-all focus-within:border-emerald-800 focus-within:ring-4 focus-within:ring-emerald-800/10">
+          <div class="flex items-center justify-between gap-2 border-b border-slate-200 bg-slate-50 px-3.5 py-2">
+            <div class="flex items-center gap-1.5">
+              <button id="insert-code" class="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-[9px] font-semibold text-slate-700 transition-colors hover:border-slate-300 disabled:cursor-not-allowed disabled:opacity-50" type="button" title="Sisipkan blok kode"><i data-lucide="code-xml" class="h-3.5 w-3.5 text-emerald-800"></i><span class="hidden sm:inline">Sisipkan kode</span></button>
+              <button id="voice-input" class="voice-action inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-[9px] font-semibold text-slate-700 transition-colors hover:border-slate-300 disabled:cursor-not-allowed disabled:opacity-50" type="button" title="Gunakan input suara"><i data-lucide="mic" class="mic-icon h-3.5 w-3.5 text-emerald-800"></i><span class="hidden sm:inline">Voice input</span><i id="voice-indicator" class="h-1.5 w-1.5 rounded-full bg-slate-300"></i></button>
+              <button id="hint" class="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-[9px] font-semibold text-slate-700 transition-colors hover:border-slate-300 disabled:cursor-not-allowed disabled:opacity-50" type="button" title="Minta petunjuk" disabled><i data-lucide="lightbulb" class="h-3.5 w-3.5 text-emerald-800"></i><span class="hidden sm:inline">Minta petunjuk</span></button>
+            </div>
+            <span class="font-mono text-[9px] text-slate-500">RAG Sync: <strong id="rag-sync" class="font-semibold text-emerald-700">Ready</strong></span>
+          </div>
+          <textarea id="answer" class="min-h-[76px] max-h-40 w-full resize-none px-4 py-3 text-xs leading-relaxed text-slate-900 outline-none placeholder:text-slate-400 disabled:cursor-not-allowed" placeholder="Tulis jawabanmu di sini..." rows="1" maxlength="5000" disabled></textarea>
+          <div class="flex items-center justify-between gap-2 border-t border-slate-100 bg-slate-50/60 px-3.5 py-2.5 sm:px-4">
+            <div class="flex min-w-0 items-center gap-2.5">
+              <span id="answer-count" class="shrink-0 font-mono text-[9px] font-semibold text-slate-600">0 kata · 0 karakter</span>
+              <span id="status" class="hidden truncate text-[9px] text-slate-500 md:inline">Mulai sesi untuk menjawab.</span>
+            </div>
+            <div class="flex shrink-0 items-center gap-3">
+              <span class="hidden items-center gap-1 font-mono text-[8px] text-slate-500 lg:inline-flex"><kbd class="rounded border border-slate-300 bg-white px-1 py-0.5 text-[8px]">Enter</kbd>kirim <span>·</span><kbd class="rounded border border-slate-300 bg-white px-1 py-0.5 text-[8px]">Shift</kbd>+<kbd class="rounded border border-slate-300 bg-white px-1 py-0.5 text-[8px]">Enter</kbd>baris baru</span>
+              <button id="send" class="inline-flex items-center gap-2 rounded-xl bg-emerald-800 px-3 py-2 text-[10px] font-bold text-white shadow-sm transition-all hover:bg-emerald-900 disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400" type="submit" aria-label="Kirim jawaban" disabled><span class="hidden sm:inline">Kirim jawaban</span><i data-lucide="corner-down-left" class="h-3.5 w-3.5"></i></button>
+            </div>
+          </div>
+        </div>
+      </form>
+
+      <section id="summary" class="mx-auto w-full max-w-5xl px-4 py-6 sm:px-6 lg:px-8" hidden aria-labelledby="summary-title"></section>
+    </main>
+  </div>
+
+  <div id="toast" class="fixed bottom-5 right-5 z-[60] max-w-[min(380px,calc(100vw-32px))] rounded-xl border border-slate-200 bg-white px-4 py-3 text-xs text-slate-800 shadow-xl" role="status" aria-live="polite" hidden></div>
+  <div id="confirm-dialog" class="fixed inset-0 z-50 grid place-items-center bg-slate-950/40 p-4 backdrop-blur-sm" hidden>
+    <section class="w-full max-w-sm rounded-2xl border-2 border-slate-200 bg-white p-5 shadow-2xl" role="dialog" aria-modal="true" aria-labelledby="dialog-title" aria-describedby="dialog-description">
+      <div class="mb-3 grid h-9 w-9 place-items-center rounded-full bg-red-50 font-bold text-red-700">!</div>
+      <h2 id="dialog-title" class="m-0 text-base font-extrabold text-slate-900">Akhiri sesi?</h2>
+      <p id="dialog-description" class="my-2 mb-5 text-xs leading-relaxed text-slate-600">Sesi latihan ini akan ditandai selesai. Kamu tetap bisa meninjau jawaban dan memulai sesi baru.</p>
+      <div class="flex justify-end gap-2 max-sm:flex-col-reverse">
+        <button id="dialog-cancel" class="rounded-lg border border-slate-300 bg-white px-3 py-2 text-[10px] font-bold text-slate-700 hover:bg-slate-50" type="button">Kembali ke sesi</button>
+        <button id="dialog-confirm" class="rounded-lg bg-red-700 px-3 py-2 text-[10px] font-bold text-white hover:bg-red-800" type="button">Akhiri sesi</button>
+      </div>
+    </section>
+  </div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
